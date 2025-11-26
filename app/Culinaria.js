@@ -2,7 +2,7 @@ import axios from 'axios';
 import React, { useEffect, useState } from 'react';
 import { Button, FlatList, StyleSheet, Text, TextInput, View } from 'react-native';
 
-const API_URL = 'http://192.168.15.7:3000/receitas';
+const API_URL = 'http://localhost:3000/receitas'; //servidor precisa estar hospedado na mesma máquina que irá executar o frontend, caso seja outra máquina, altere o IP para o IP da rede
 
 export default function App() {
   const [receitas, setReceitas] = useState([]);
